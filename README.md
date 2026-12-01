@@ -7,20 +7,10 @@ HuskyLens 얼굴 인식 센서를 이용해 등록된 얼굴과 등록되지 않
 
 ## 어떤 부품으로
 
-- 라즈베리파이 피코 2 W
+- 라즈베리파이 피코 
 - HuskyLens 얼굴 인식 센서
 - OLED 디스플레이
-- WS2813 RGB LED
-
-## 어떻게 연결했나
-
-| 부품 | 피코 핀 |
-|---|---|
-| HuskyLens SDA | GP6 |
-| HuskyLens SCL | GP7 |
-| OLED SDA | GP8 |
-| OLED SCL | GP9 |
-| RGB LED | GP16 |
+- RGB LED
 
 ## 어떻게 작동하나
 
